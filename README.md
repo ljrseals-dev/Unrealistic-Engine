@@ -84,6 +84,12 @@ c.walker_ik_smoothing = 0.2f;
 
 See `scenes/viewport.scene`. Statements are `world`, `render`, `view`, `actor`, `component`. Unknown keys or types fail loudly.
 
+## Blender / GLB interchange
+
+The Blender authoring add-on is maintained separately in [ljrseals-dev/jubilant-guide](https://github.com/ljrseals-dev/jubilant-guide). Its GLB export and Blender-side round-trip are verified independently; they do not prove native engine import.
+
+The native C++17 import boundary is specified in [docs/GLB_IMPORT_CONTRACT.md](docs/GLB_IMPORT_CONTRACT.md). The contract is M2a design work only: a native GLB parser, asset conversion, engine rendering, and visual-equivalence checks are not yet implemented.
+
 ## License
 
 MIT (same as the upstream procedural-anim toolkit).
